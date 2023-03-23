@@ -1,8 +1,11 @@
 ## Installation Instructions
 
 ### 1. Install Git
-- Go to the official Git website (`https://git-scm.com/downloads`) and download the Git installer for your operating system. 
+- Go to the official Git website (`https://git-scm.com/downloads`) and download the Git x64 installer for your operating system. 
 - Once the installer is downloaded, run it and follow the installation instructions.
+
+![image](https://user-images.githubusercontent.com/123031431/227075335-8aa71c46-489d-480d-bab9-7d496b73d630.png)
+
 
 ### 2. Install Python
 - Go to the official Python website (`https://www.python.org/downloads/`) and download the latest version of Python 3.x for your operating system. 
