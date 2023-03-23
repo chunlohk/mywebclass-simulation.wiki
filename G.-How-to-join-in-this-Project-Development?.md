@@ -23,7 +23,7 @@
 
 **ssh-keygen -o**
 
-![image](https://user-images.githubusercontent.com/123031431/227076847-c82dc832-cc91-44e8-a598-e9a8cdfc9716.png)
+![image](https://user-images.githubusercontent.com/123031431/227079711-e892fe12-6536-4992-9a11-2df441599dd7.png)
 
 ### 3. Install Python
 - Go to the official Python website (`https://www.python.org/downloads/`) and download the latest version of Python 3.x for your operating system. 
@@ -42,6 +42,11 @@
 
 ### 7. Add SSH Key into your GitHub 
 
+"https://github.com/settings/keys"
+
+![image](https://user-images.githubusercontent.com/123031431/227079571-a0999e71-64cf-4a2a-bfa4-941c9d678963.png)
+
+
 ### 8. Clone the GitHub repository
 - Open a terminal window and navigate to the directory where you want to clone the repository. 
 - Run the following command to clone the repository: 
@@ -53,6 +58,8 @@ Replace `username` with the GitHub username of the repository owner and `reposit
 ### 9. Open the project in PyCharm
 - Open PyCharm Community Edition and select "Open" from the "File" menu. 
 - Navigate to the directory where you cloned the repository and select the project folder.
+
+![image](https://user-images.githubusercontent.com/123031431/227079871-b45c3182-5442-4ff3-8c6c-9ca1af8a6998.png)
 
 ### 10. Install project dependencies
 - In PyCharm, open the terminal window and navigate to the project directory. 
