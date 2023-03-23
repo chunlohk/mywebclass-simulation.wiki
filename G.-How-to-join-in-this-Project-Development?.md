@@ -19,7 +19,7 @@
 
 ### 2. Create SSH Public Key with Git Bash
 
-- Run the following command to create SSH Public Key
+- Run the following command to create OPENSSH Public Key (retrieve id_rsa.pub in (C:\Users\[Username]\.ssh\id_rsa.pub)
 
 **ssh-keygen -o**
 
@@ -36,8 +36,13 @@
 ### 5. Install Docker
 - Go to the official Docker website (`https://docs.docker.com/get-docker/`) and download the Docker installer for your operating system. 
 - Once the installer is downloaded, run it and follow the installation instructions.
+- Login to your Docker Hub Account
 
-### 6. Clone the GitHub repository
+### 6. Login to GitHub and contact developer (cyl4@njit.edu) to add as part of contributor 
+
+### 7. Add SSH Key into your GitHub 
+
+### 8. Clone the GitHub repository
 - Open a terminal window and navigate to the directory where you want to clone the repository. 
 - Run the following command to clone the repository: 
 
@@ -45,17 +50,17 @@ git clone https://github.com/username/repository-name.git
 
 Replace `username` with the GitHub username of the repository owner and `repository-name` with the name of the repository.
 
-### 7. Open the project in PyCharm
+### 9. Open the project in PyCharm
 - Open PyCharm Community Edition and select "Open" from the "File" menu. 
 - Navigate to the directory where you cloned the repository and select the project folder.
 
-### 8. Install project dependencies
+### 10. Install project dependencies
 - In PyCharm, open the terminal window and navigate to the project directory. 
 - Run the following command to install the project dependencies: 
 
 pip install -r requirements.txt
 
-### 9. Build and run the Docker container
+### 11. Build and run the Docker container
 - In PyCharm, open the terminal window and navigate to the project directory. 
 - Run the following command to build the Docker container: 
 
@@ -68,5 +73,5 @@ docker run -p 8000:8000 project-name
 
 Replace `project-name` with the name of the project.
 
-### 10. Access the web application
+### 12. Access the web application
 - Open a web browser and go to `http://localhost:8000` to access the web application.
