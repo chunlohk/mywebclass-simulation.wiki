@@ -17,20 +17,27 @@
 ![image](https://user-images.githubusercontent.com/123031431/227075909-15f22dc1-2105-4da3-bcf0-7d3afd76652f.png)
 ![image](https://user-images.githubusercontent.com/123031431/227075984-dcc797f6-cf5f-4a4c-96c5-7252fcb3e5ec.png)
 
+### 2. Create SSH Public Key with Git Bash
 
-### 2. Install Python
+- Run the following command to create SSH Public Key
+
+**ssh-keygen -o**
+
+![image](https://user-images.githubusercontent.com/123031431/227076847-c82dc832-cc91-44e8-a598-e9a8cdfc9716.png)
+
+### 3. Install Python
 - Go to the official Python website (`https://www.python.org/downloads/`) and download the latest version of Python 3.x for your operating system. 
 - Once the installer is downloaded, run it and follow the installation instructions.
 
-### 3. Install Node.js
+### 4. Install Node.js
 - Go to the official Node.js website (`https://nodejs.org/en/download/`) and download the Node.js installer for your operating system. 
 - Once the installer is downloaded, run it and follow the installation instructions.
 
-### 4. Install Docker
+### 5. Install Docker
 - Go to the official Docker website (`https://docs.docker.com/get-docker/`) and download the Docker installer for your operating system. 
 - Once the installer is downloaded, run it and follow the installation instructions.
 
-### 5. Clone the GitHub repository
+### 6. Clone the GitHub repository
 - Open a terminal window and navigate to the directory where you want to clone the repository. 
 - Run the following command to clone the repository: 
 
@@ -38,17 +45,17 @@ git clone https://github.com/username/repository-name.git
 
 Replace `username` with the GitHub username of the repository owner and `repository-name` with the name of the repository.
 
-### 6. Open the project in PyCharm
+### 7. Open the project in PyCharm
 - Open PyCharm Community Edition and select "Open" from the "File" menu. 
 - Navigate to the directory where you cloned the repository and select the project folder.
 
-### 7. Install project dependencies
+### 8. Install project dependencies
 - In PyCharm, open the terminal window and navigate to the project directory. 
 - Run the following command to install the project dependencies: 
 
 pip install -r requirements.txt
 
-### 8. Build and run the Docker container
+### 9. Build and run the Docker container
 - In PyCharm, open the terminal window and navigate to the project directory. 
 - Run the following command to build the Docker container: 
 
@@ -61,5 +68,5 @@ docker run -p 8000:8000 project-name
 
 Replace `project-name` with the name of the project.
 
-### 9. Access the web application
+### 10. Access the web application
 - Open a web browser and go to `http://localhost:8000` to access the web application.
