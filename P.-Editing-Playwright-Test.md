@@ -1,4 +1,4 @@
-# Why Do We Need Playwright Test in Development?
+# A. Why Do We Need Playwright Test in Development?
 
 Playwright test is an essential tool in development because it helps ensure the quality, reliability, and performance of web applications. Here are some reasons why Playwright test is important in development:
 
@@ -32,10 +32,51 @@ Playwright test supports a wide range of web technologies, including Single Page
 
 In summary, Playwright test is an important tool for modern web development because it helps developers ensure the quality and reliability of their applications, streamline the development process, and integrate with CI/CD pipelines for continuous testing and deployment.
 
+# B. Positive Testing in Software Testing
+
+In software testing, a **positive test** is a test that verifies that a system or application behaves correctly when it receives expected or valid input. The purpose of positive testing is to ensure that the system works as intended and meets the functional requirements.
+
+## Positive Testing in Web Development
+
+In the context of web development, positive testing could involve testing scenarios where a user:
+
+- Enters valid data into a form
+- Clicks on a working link
+- Accesses a page that they have permission to view
+
+Positive testing can help ensure that the application or website functions correctly in expected situations, and that users can complete their tasks without encountering errors or issues.
+
+## Importance of Positive Testing
+
+Overall, positive testing is an important part of software testing that complements **negative testing**, which focuses on identifying defects or vulnerabilities in the system that could lead to errors or security issues. Together, positive and negative testing can help ensure that the system is reliable, secure, and meets the user's needs.
 
 # Playwright Installation and Test Recording Guide
 
 This guide provides step-by-step instructions on how to install Playwright into your Visual Studio Code (VSCode) project and use the "record test" feature to create your own Playwright test.
+
+# C. Negative Testing in Software Testing
+
+Negative testing is a crucial aspect of software testing that focuses on verifying how a system or application behaves when it receives unexpected, invalid, or incorrect input. The primary goal of negative testing is to identify potential defects, vulnerabilities, or issues that could lead to errors or security problems.
+
+## Negative Testing in Web Development
+
+In the context of web development, negative testing might involve testing scenarios where a user:
+
+- Enters invalid data into a form
+- Attempts to access a non-existent or restricted page
+- Interacts with broken or incorrect UI elements
+
+Negative testing helps ensure that the application or website handles errors gracefully, displays appropriate error messages, and prevents users from performing unintended actions or exploiting vulnerabilities.
+
+## Importance of Negative Testing
+
+Negative testing plays a vital role in software testing, as it complements **positive testing**, which focuses on confirming that the system works correctly with valid input. By performing both positive and negative testing, developers and testers can:
+
+- Increase the reliability and stability of the system
+- Enhance the overall user experience by handling edge cases and errors
+- Improve the security of the application or website by identifying and fixing vulnerabilities
+
+In summary, negative testing is an essential part of software testing that helps ensure the system's robustness, security, and ability to meet users' needs in various scenarios.
 
 ## 1. Install Node.js
 
