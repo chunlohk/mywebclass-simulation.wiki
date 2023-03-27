@@ -111,22 +111,22 @@
    - Generate reports for data-driven decision making
 
 ### 7. SEO Epics
-Optimize website structure, speed, and other technical factors to improve search engine rankings.
+- **Optimize website structure, speed, and other technical factors to improve search engine rankings.
 
-Increase the number of high-quality backlinks to the website to improve domain authority.
+- **Increase the number of high-quality backlinks to the website to improve domain authority.
 
-Conduct research to identify high-potential keywords and phrases that the website can rank for.
+- **Conduct research to identify high-potential keywords and phrases that the website can rank for.
 
-Analyze competitors' keywords and strategies to identify gaps and opportunities for the website.
+- **Analyze competitors' keywords and strategies to identify gaps and opportunities for the website.
 
-Optimize website content, including titles, meta descriptions, and headers, to improve relevance and readability.
+- **Optimize website content, including titles, meta descriptions, and headers, to improve relevance and readability.
 
-Create high-quality, SEO-friendly content that targets relevant keywords and provides value to users.
+- **Create high-quality, SEO-friendly content that targets relevant keywords and provides value to users.
 
-SEO User Stories:
+#### User Stories:
 
-As a website owner, I want to improve my website's search engine visibility, so that more users can discover my content.
+1. As a website owner, I want to improve my website's search engine visibility, so that more users can discover my content.
 
-As a content creator, I want to identify high-potential keywords and phrases to target in my content, so that I can rank higher in search engine results.
+2. As a content creator, I want to identify high-potential keywords and phrases to target in my content, so that I can rank higher in search engine results.
 
-As a SEO specialist, I want to optimize website structure and content to improve search engine rankings and drive more traffic to the website.
+3. As a SEO specialist, I want to optimize website structure and content to improve search engine rankings and drive more traffic to the website.
