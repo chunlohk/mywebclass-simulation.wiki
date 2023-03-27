@@ -113,15 +113,15 @@ Locate the link of MyWebClass.org development link and copy the webpage address 
 
 Click on the Playwright Test Recorder icon in the VSCode sidebar or press `Ctrl+Shift+P` and search for "Playwright: Launch Test Recorder." Select the command and press Enter.
 
-## 11. Record your test
+## 8. Record your test
 
 In the Test Recorder, click the "Recording New" button. This will launch a new chromium browser instance. Paste the link you wish to test. Perform the actions you want to test on your website, and the recorder will generate the corresponding Playwright code.
 
-## 12. Save the recorded test
+## 9. Save the recorded test
 
 Once you've finished recording your test, click the "Stop Recording" button. The recorder will generate a test file with the recorded code. Save the file to your "tests" folder.
 
-## 13. Run your test
+## 10. Run your test
 
 To run your test, open the terminal or command prompt in your project folder and run the following command:
 
