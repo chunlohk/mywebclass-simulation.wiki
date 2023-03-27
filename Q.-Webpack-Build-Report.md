@@ -1,5 +1,8 @@
 ## Webpack Build Report
 
+### Build Size
+- The total size of assets in the build directory is 1.15 MiB.
+
 ### HTML files and their sizes
 - `content.html` - 12.5 KiB
 - `privacy.html` - 8.09 KiB
@@ -24,8 +27,12 @@ The following cacheable modules were identified:
 - `bootstrap-icons.woff2`
 - `bootstrap-icons.woff`
 
+### Webpack Runtime
+- Webpack 5.76.3 was used to compile the build.
+- The build was completed in 21255 ms.
+- Runtime modules with a total size of 2.42 KiB were identified.
+
 ### Conclusion and Recommendations
-- The total size of assets in the build directory is 1.15 MiB.
 - The main entry point (`index.js`) and the image file (`KidsLearnAI-f99e94c459214caed13b.png`) exceed the recommended size limit of 244 KiB. This can impact web performance.
 - The report recommends using `import()` or `require.ensure` to lazy load some parts of the application to limit the size of the bundles.
 - Consider optimizing the images and reducing their size.
