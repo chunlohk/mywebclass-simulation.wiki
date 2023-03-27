@@ -119,13 +119,16 @@ In the Test Recorder, click the "Recording New" button. This will launch a new c
 
 ## 9. Save the recorded test
 
-Once you've finished recording your test, click the "Stop Recording" button. The recorder will generate a test file with the recorded code. Save the file to your "tests" folder.
+Once you've finished recording your test, click the "cancel" button to stop record. The recorder will generate a test file with the recorded code. Save the file to your "tests" folder as test-[number of instace].spec.ts.
+
+<img width="343" alt="image" src="https://user-images.githubusercontent.com/123031431/228068865-7cc87059-758a-4e53-9b18-67149e06e74f.png">
+
 
 ## 10. Run your test
 
-To run your test, open the terminal or command prompt in your project folder and run the following command:
+To run your test, open the terminal or command prompt in your project folder (/tests) and run the following command:
 
 ```
-npm test
+npx playwright test
 ```
 The test runner will execute your tests and display the results.
