@@ -50,10 +50,6 @@ Positive testing can help ensure that the application or website functions corre
 
 Overall, positive testing is an important part of software testing that complements **negative testing**, which focuses on identifying defects or vulnerabilities in the system that could lead to errors or security issues. Together, positive and negative testing can help ensure that the system is reliable, secure, and meets the user's needs.
 
-# Playwright Installation and Test Recording Guide
-
-This guide provides step-by-step instructions on how to install Playwright into your Visual Studio Code (VSCode) project and use the "record test" feature to create your own Playwright test.
-
 # C. Negative Testing in Software Testing
 
 Negative testing is a crucial aspect of software testing that focuses on verifying how a system or application behaves when it receives unexpected, invalid, or incorrect input. The primary goal of negative testing is to identify potential defects, vulnerabilities, or issues that could lead to errors or security problems.
@@ -77,6 +73,10 @@ Negative testing plays a vital role in software testing, as it complements **pos
 - Improve the security of the application or website by identifying and fixing vulnerabilities
 
 In summary, negative testing is an essential part of software testing that helps ensure the system's robustness, security, and ability to meet users' needs in various scenarios.
+
+# D. Playwright Installation and Test Recording Guide
+
+This guide provides step-by-step instructions on how to install Playwright into your Visual Studio Code (VSCode) project and use the "record test" feature to create your own Playwright test.
 
 ## 1. Install Node.js
 
