@@ -1,3 +1,37 @@
+## Webpack Build Report
+
+### HTML files and their sizes
+- `content.html` - 12.5 KiB
+- `privacy.html` - 8.09 KiB
+- `story.html` - 6.32 KiB
+- `index.html` - 4.47 KiB
+- `startnow.html` - 4.35 KiB
+- `contact.html` - 4.21 KiB
+
+### Fonts
+The following fonts were identified:
+- `fonts/bootstrap-icons.woff?24e3eb84d0bcaf83d77f904c78ac1f47`
+- `fonts/bootstrap-icons.woff2?24e3eb84d0bcaf83d77f904c78ac1f47`
+
+### JavaScripts
+The following JavaScript modules were identified:
+- `main.js`
+- `allPages.js`
+
+### Cacheable Modules
+The following cacheable modules were identified:
+- 16 SVG image modules
+- `bootstrap-icons.woff2`
+- `bootstrap-icons.woff`
+
+### Conclusion and Recommendations
+- The total size of assets in the build directory is 1.15 MiB.
+- The main entry point (`index.js`) and the image file (`KidsLearnAI-f99e94c459214caed13b.png`) exceed the recommended size limit of 244 KiB. This can impact web performance.
+- The report recommends using `import()` or `require.ensure` to lazy load some parts of the application to limit the size of the bundles.
+- Consider optimizing the images and reducing their size.
+- It is also recommended to break down the main entry point into smaller modules to reduce its size.
+- Finally, testing the website's performance after implementing the recommended changes is advised to ensure improved web performance.
+
 ```
 PS C:\Users\Chun\PycharmProjects\chun-mywebclass-simulation-4> npm run build
 
